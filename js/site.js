@@ -21,7 +21,7 @@ const I18N = {
         theme_light: "切换到日间模式",
 
         games_title: "游戏库",
-        games_intro: "主要制作 bara、BL、furry 等风格的游戏",
+        games_intro: "主要制作 bara、m4m、furry 等风格的游戏",
 
         ourchat: "OurChat",
         gympup: "健身小狗",
@@ -38,7 +38,7 @@ const I18N = {
 
         ourchat_type: "桌宠、AI 智能体、聊天模拟器",
         gympup_type: "furry、视觉小说、桌面宠物",
-        pondthing_type: "恐怖、BL、bara、叙事、解谜",
+        pondthing_type: "恐怖、m4m、bara、叙事、解谜",
         gympup_eta: "预计 2026 年 11 月上旬上线",
         pondthing_eta: "预计 2027 年 1 月中旬上线",
         ourchat_shot: "OurChat 应用截图",
@@ -59,7 +59,7 @@ const I18N = {
 
         about_title: "关于我",
         about_role: "独立游戏开发者",
-        about_intro: "我是一名独立游戏开发者，喜欢制作 bara、BL、furry、叙事、解谜等类型的游戏。您可在以下社媒中获得游戏相关动态，也可直接与我联系。",
+        about_intro: "我是一名独立游戏开发者，喜欢制作 bara、m4m、furry、叙事、解谜等类型的游戏。您可在以下社媒中获得游戏相关动态，也可直接与我联系。",
         about_follow: "关注我",
         about_support: "支持我",
         about_contact: "联系方式",
@@ -86,7 +86,7 @@ const I18N = {
         theme_light: "Switch to day mode",
 
         games_title: "Games",
-        games_intro: "Games with bara, BL and furry themes",
+        games_intro: "Games with bara, m4m and furry themes",
 
         ourchat: "OurChat",
         gympup: "GymPup",
@@ -103,7 +103,7 @@ const I18N = {
 
         ourchat_type: "Desktop pet, AI agent, chat simulator",
         gympup_type: "Furry, visual novel, desktop pet",
-        pondthing_type: "Horror, BL, bara, narrative, puzzle",
+        pondthing_type: "Horror, m4m, bara, narrative, puzzle",
         gympup_eta: "Planned for early November 2026",
         pondthing_eta: "Planned for mid January 2027",
         ourchat_shot: "OurChat app screenshot",
@@ -124,7 +124,7 @@ const I18N = {
 
         about_title: "About",
         about_role: "Indie game developer",
-        about_intro: "I'm an indie game developer who enjoys creating games featuring bara, BL, furry, narrative and puzzle elements. Follow me on the platforms below for updates, or get in touch directly.",
+        about_intro: "I'm an indie game developer who enjoys creating games featuring bara, m4m, furry, narrative and puzzle elements. Follow me on the platforms below for updates, or get in touch directly.",
         about_follow: "Follow",
         about_support: "Support",
         about_contact: "Contact",
@@ -151,7 +151,7 @@ const I18N = {
         theme_light: "Включить светлую тему",
 
         games_title: "Игры",
-        games_intro: "Игры в жанрах bara, BL и furry",
+        games_intro: "Игры в жанрах bara, m4m и furry",
 
         ourchat: "OurChat",
         gympup: "GymPup",
@@ -168,7 +168,7 @@ const I18N = {
 
         ourchat_type: "Питомец на рабочем столе, ИИ-агент, симулятор общения",
         gympup_type: "Furry, визуальная новелла, питомец на рабочем столе",
-        pondthing_type: "Хоррор, BL, bara, сюжетная игра, головоломка",
+        pondthing_type: "Хоррор, m4m, bara, сюжетная игра, головоломка",
         gympup_eta: "Планируется в начале ноября 2026 года",
         pondthing_eta: "Планируется в середине января 2027 года",
         ourchat_shot: "Скриншот приложения OurChat",
@@ -189,7 +189,7 @@ const I18N = {
 
         about_title: "Обо мне",
         about_role: "Независимый разработчик игр",
-        about_intro: "Я независимый разработчик игр. Мне нравится создавать игры в жанрах bara, BL, furry, а также сюжетные игры и головоломки. Следите за новостями в моих соцсетях или напишите мне напрямую.",
+        about_intro: "Я независимый разработчик игр. Мне нравится создавать игры в жанрах bara, m4m, furry, а также сюжетные игры и головоломки. Следите за новостями в моих соцсетях или напишите мне напрямую.",
         about_follow: "Подписаться",
         about_support: "Поддержать",
         about_contact: "Контакты",
@@ -216,7 +216,7 @@ const I18N = {
         theme_light: "デイモードに切り替え",
 
         games_title: "ゲーム一覧",
-        games_intro: "Bara、BL、Furry などのテーマのゲームを制作しています",
+        games_intro: "Bara、m4m、Furry などのテーマのゲームを制作しています",
 
         ourchat: "OurChat",
         gympup: "GymPup",
@@ -233,7 +233,7 @@ const I18N = {
 
         ourchat_type: "デスクトップペット、AIエージェント、チャットシミュレーター",
         gympup_type: "Furry、ビジュアルノベル、デスクトップペット",
-        pondthing_type: "ホラー、BL、Bara、ナラティブ、パズル",
+        pondthing_type: "ホラー、m4m、Bara、ナラティブ、パズル",
         gympup_eta: "2026年11月上旬リリース予定",
         pondthing_eta: "2027年1月中旬リリース予定",
         ourchat_shot: "OurChat アプリのスクリーンショット",
@@ -254,7 +254,7 @@ const I18N = {
 
         about_title: "プロフィール",
         about_role: "インディーゲーム開発者",
-        about_intro: "Bara、BL、Furry、ナラティブ、パズルなどのジャンルのゲームを制作しているインディーゲーム開発者です。以下のSNSでゲームに関する最新情報をチェックしたり、直接ご連絡いただけます。",
+        about_intro: "Bara、m4m、Furry、ナラティブ、パズルなどのジャンルのゲームを制作しているインディーゲーム開発者です。以下のSNSでゲームに関する最新情報をチェックしたり、直接ご連絡いただけます。",
         about_follow: "フォロー",
         about_support: "サポート",
         about_contact: "お問い合わせ",
@@ -281,7 +281,7 @@ const I18N = {
         theme_light: "切換到日間模式",
 
         games_title: "遊戲庫",
-        games_intro: "主要製作 bara、BL、furry 等風格的遊戲",
+        games_intro: "主要製作 bara、m4m、furry 等風格的遊戲",
 
         ourchat: "OurChat",
         gympup: "健身小狗",
@@ -298,7 +298,7 @@ const I18N = {
 
         ourchat_type: "桌寵、AI 智能體、聊天模擬器",
         gympup_type: "furry、視覺小說、桌面寵物",
-        pondthing_type: "恐怖、BL、bara、敘事、解謎",
+        pondthing_type: "恐怖、m4m、bara、敘事、解謎",
         gympup_eta: "預計 2026 年 11 月上旬上線",
         pondthing_eta: "預計 2027 年 1 月中旬上線",
         ourchat_shot: "OurChat 應用程式截圖",
@@ -319,7 +319,7 @@ const I18N = {
 
         about_title: "關於我",
         about_role: "獨立遊戲開發者",
-        about_intro: "我是一名獨立遊戲開發者，喜歡製作 bara、BL、furry、敘事、解謎等類型的遊戲。您可以在以下社群媒體獲得遊戲相關動態，也可以直接與我聯絡。",
+        about_intro: "我是一名獨立遊戲開發者，喜歡製作 bara、m4m、furry、敘事、解謎等類型的遊戲。您可以在以下社群媒體獲得遊戲相關動態，也可以直接與我聯絡。",
         about_follow: "追蹤我",
         about_support: "支持我",
         about_contact: "聯絡方式",
