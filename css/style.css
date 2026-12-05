@@ -131,7 +131,7 @@ body {
     color: var(--ink);
 
     font-family: var(--font-sans);
-    font-size: 15px;
+    font-size: 19.5px;
     line-height: 1.7;
 
     -webkit-font-smoothing: antialiased;
@@ -214,7 +214,7 @@ input {
     flex: none;
 
     color: var(--ink);
-    font-size: 16px;
+    font-size: 20.8px;
     font-weight: 700;
     letter-spacing: -0.01em;
 }
@@ -242,7 +242,7 @@ input {
     border-radius: var(--radius-sm);
 
     color: var(--ink-2);
-    font-size: 14px;
+    font-size: 18.2px;
     font-weight: 500;
 
     transition: background-color 0.15s var(--ease), color 0.15s var(--ease);
@@ -285,7 +285,7 @@ input {
     background-size: 12px 12px;
 
     color: var(--ink-2);
-    font-size: 13px;
+    font-size: 16.9px;
     cursor: pointer;
 
     transition: border-color 0.15s var(--ease), background-color 0.15s var(--ease);
@@ -315,7 +315,7 @@ input {
     background: var(--surface);
     color: var(--ink-2);
 
-    font-size: 15px;
+    font-size: 19.5px;
     line-height: 1;
     cursor: pointer;
 
@@ -353,14 +353,14 @@ main {
 .page-head h1 {
     margin: 0 0 6px;
 
-    font-size: clamp(24px, 3.4vw, 30px);
+    font-size: clamp(31.2px, 4.42vw, 39px);
     font-weight: 700;
 }
 
 .page-head p {
     margin: 0;
     color: var(--muted);
-    font-size: 14px;
+    font-size: 18.2px;
 }
 
 .breadcrumb {
@@ -371,7 +371,7 @@ main {
     margin: 0 0 22px;
 
     color: var(--muted);
-    font-size: 13px;
+    font-size: 16.9px;
 }
 
 .breadcrumb a {
@@ -457,7 +457,7 @@ a.card:active {
     border-bottom: 1px dashed var(--line-strong);
 
     color: var(--muted);
-    font-size: 13px;
+    font-size: 16.9px;
     text-align: center;
 }
 
@@ -480,21 +480,21 @@ a.card:active {
 
 .card-body h2 {
     margin: 0;
-    font-size: 17px;
+    font-size: 22.1px;
     font-weight: 650;
 }
 
 .card-type {
     margin: 0;
     color: var(--muted);
-    font-size: 13.5px;
+    font-size: 17.55px;
     line-height: 1.6;
 }
 
 .card-eta {
     margin: 0;
     color: var(--ink-2);
-    font-size: 13px;
+    font-size: 16.9px;
 }
 
 .card-cta {
@@ -502,7 +502,7 @@ a.card:active {
     padding-top: 8px;
 
     color: var(--accent);
-    font-size: 13.5px;
+    font-size: 17.55px;
     font-weight: 500;
 }
 
@@ -524,7 +524,7 @@ a.card:hover .card-cta {
     background: var(--badge-bg);
     color: var(--badge-ink);
 
-    font-size: 12px;
+    font-size: 15.6px;
     font-weight: 500;
     line-height: 1.6;
     white-space: nowrap;
@@ -548,12 +548,98 @@ a.card:hover .card-cta {
 
 
 /* =========================================================
+   5b. Home — acknowledgements
+   ========================================================= */
+
+.credits {
+    margin: 54px 0 0;
+    padding-top: 32px;
+    border-top: 1px solid var(--line);
+}
+
+.credits-title {
+    margin: 0 0 10px;
+
+    color: var(--ink);
+    font-size: 28.08px;
+    font-weight: 700;
+}
+
+.credits-intro {
+    max-width: 66ch;
+    margin: 0 0 28px;
+
+    color: var(--muted);
+    font-size: 17.55px;
+    line-height: 1.8;
+}
+
+.credit-groups {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px 42px;
+}
+
+.credit-group {
+    min-width: 0;
+}
+
+.credit-label {
+    margin: 0 0 12px;
+
+    color: var(--muted);
+    font-size: 19.89px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.credit-list {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+
+    color: var(--ink-2);
+    font-size: 18.135px;
+    line-height: 1.95;
+    list-style: none;
+}
+
+.credit-list li {
+    display: inline-flex;
+    align-items: baseline;
+    min-width: 0;
+}
+
+.credit-list li:not(:last-child)::after {
+    content: "·";
+    margin: 0 10px;
+    color: var(--line-strong);
+}
+
+.credit-link {
+    color: var(--ink-2);
+    text-decoration-line: underline;
+    text-decoration-color: var(--line-strong);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+
+    transition: color 0.15s var(--ease), text-decoration-color 0.15s var(--ease);
+}
+
+.credit-link:hover {
+    color: var(--accent);
+    text-decoration-color: currentColor;
+}
+
+
+/* =========================================================
    6. Game detail
    ========================================================= */
 
 .detail-head h1 {
     margin: 0;
-    font-size: clamp(26px, 4vw, 34px);
+    font-size: clamp(33.8px, 5.2vw, 44.2px);
     font-weight: 700;
 }
 
@@ -561,7 +647,7 @@ a.card:hover .card-cta {
     margin: 8px 0 0;
 
     color: var(--muted);
-    font-size: 14px;
+    font-size: 18.2px;
     line-height: 1.6;
 }
 
@@ -576,7 +662,7 @@ a.card:hover .card-cta {
 
 .detail-meta .muted {
     color: var(--muted);
-    font-size: 13.5px;
+    font-size: 17.55px;
 }
 
 .detail-desc {
@@ -584,7 +670,7 @@ a.card:hover .card-cta {
     margin: 22px 0 0;
 
     color: var(--ink-2);
-    font-size: 15px;
+    font-size: 19.5px;
     line-height: 1.85;
 }
 
@@ -609,7 +695,7 @@ a.card:hover .card-cta {
     background: var(--surface);
     color: var(--ink);
 
-    font-size: 14px;
+    font-size: 18.2px;
     font-weight: 500;
     white-space: nowrap;
     cursor: pointer;
@@ -648,7 +734,7 @@ a.card:hover .card-cta {
     margin: 0 0 6px;
 
     color: var(--ink);
-    font-size: 15px;
+    font-size: 19.5px;
     font-weight: 650;
 }
 
@@ -656,7 +742,7 @@ a.card:hover .card-cta {
     margin: 0 0 16px;
 
     color: var(--muted);
-    font-size: 13px;
+    font-size: 16.9px;
 }
 
 .shot-grid {
@@ -732,14 +818,14 @@ a.card:hover .card-cta {
 
 .about-name {
     margin: 0;
-    font-size: 20px;
+    font-size: 26px;
     font-weight: 700;
 }
 
 .about-role {
     margin: 2px 0 0;
     color: var(--muted);
-    font-size: 13.5px;
+    font-size: 17.55px;
 }
 
 .about-intro {
@@ -747,7 +833,7 @@ a.card:hover .card-cta {
     margin: 22px 0 0;
 
     color: var(--ink-2);
-    font-size: 15px;
+    font-size: 19.5px;
     line-height: 1.85;
 }
 
@@ -759,7 +845,7 @@ a.card:hover .card-cta {
     margin: 0 0 12px;
 
     color: var(--muted);
-    font-size: 12.5px;
+    font-size: 16.25px;
     font-weight: 600;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -797,7 +883,7 @@ a.card:hover .card-cta {
     background: var(--surface);
     color: var(--ink-2);
 
-    font-size: 13.5px;
+    font-size: 17.55px;
 
     transition:
         background-color 0.15s var(--ease),
@@ -820,7 +906,7 @@ a.card:hover .card-cta {
 
 .about-mail {
     margin: 0;
-    font-size: 14px;
+    font-size: 18.2px;
 }
 
 
@@ -875,7 +961,7 @@ a.card:hover .card-cta {
     background: rgba(255, 255, 255, 0.1);
     color: #fff;
 
-    font-size: 14px;
+    font-size: 18.2px;
     cursor: pointer;
 }
 
@@ -887,7 +973,7 @@ a.card:hover .card-cta {
     min-width: 62px;
 
     color: rgba(255, 255, 255, 0.85);
-    font-size: 13px;
+    font-size: 16.9px;
     font-variant-numeric: tabular-nums;
     text-align: center;
 }
@@ -915,7 +1001,7 @@ a.card:hover .card-cta {
     padding: 20px 24px;
 
     color: var(--muted);
-    font-size: 13px;
+    font-size: 16.9px;
 }
 
 .footer-inner p {
@@ -964,7 +1050,7 @@ a.card:hover .card-cta {
     background: var(--surface);
     color: var(--ink);
 
-    font-size: 14px;
+    font-size: 18.2px;
 }
 
 .skip-link:focus {
@@ -982,6 +1068,10 @@ a.card:hover .card-cta {
    ========================================================= */
 
 @media (max-width: 900px) {
+
+    .credit-groups {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 
     .about-card {
         grid-template-columns: minmax(0, 1fr);
@@ -1004,7 +1094,7 @@ a.card:hover .card-cta {
     }
 
     body {
-        font-size: 14.5px;
+        font-size: 18.85px;
     }
 
     .header-inner {
@@ -1018,20 +1108,20 @@ a.card:hover .card-cta {
 
     .nav a {
         padding: 5px 8px;
-        font-size: 13.5px;
+        font-size: 17.55px;
     }
 
     .lang {
         max-width: 92px;
         padding: 5px 24px 5px 8px;
         background-position: right 6px center;
-        font-size: 12.5px;
+        font-size: 16.25px;
     }
 
     .icon-btn {
         width: 30px;
         height: 30px;
-        font-size: 14px;
+        font-size: 18.2px;
     }
 
     main {
@@ -1041,6 +1131,11 @@ a.card:hover .card-cta {
     .grid {
         grid-template-columns: minmax(0, 1fr);
         gap: 14px;
+    }
+
+    .credit-groups {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
     }
 
     .card {
@@ -1064,7 +1159,7 @@ a.card:hover .card-cta {
     }
 
     .card-body h2 {
-        font-size: 16px;
+        font-size: 20.8px;
     }
 
     .shot-grid {
@@ -1073,7 +1168,7 @@ a.card:hover .card-cta {
 
     .footer-inner {
         padding: 18px 16px;
-        font-size: 12.5px;
+        font-size: 16.25px;
     }
 }
 
