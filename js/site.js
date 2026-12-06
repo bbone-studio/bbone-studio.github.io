@@ -47,7 +47,7 @@ const I18N = {
 
         ourchat_desc: "OurChat 是一款免费的 OC 桌宠聊天模拟器，可以自由导入桌宠形象，目前支持 OpenAI 格式的 API 接入。",
         gympup_desc: "一款兽人题材的恋爱叙事游戏，融合桌面挂机与视觉小说玩法，您将在陪伴中见证主角从身体到内心的双重成长与蜕变。",
-        pondthing_desc: "一款微恐叙事解谜游戏。在一场以死亡为终点的仪式中，主角获得了回溯时间的能力。面对不断重复的轮回与逐渐扭曲的人际关系，每一次选择都将导向截然不同的命运。",
+        pondthing_desc: "《池中物》是一款微恐叙事解谜游戏。主要讲述自恋的少年沈青衡被卷入献祭仪式后，心灵逐渐麻木、崩溃，又最终被家人们用'爱'拯救的故事",
 
         screenshots: "游戏截图",
         screenshots_app: "应用截图",
@@ -116,7 +116,7 @@ const I18N = {
 
         ourchat_desc: "OurChat is a free OC desktop pet chat simulator. You can freely import your own desktop pet characters, and it currently supports OpenAI-compatible API connections.",
         gympup_desc: "A furry romance narrative game that combines desktop idle gameplay with visual novel elements. Through companionship, you'll witness the protagonist's transformation and growth, both physically and emotionally.",
-        pondthing_desc: "A narrative puzzle game with a touch of horror. During a ritual that ends in death, the protagonist gains the ability to turn back time. Trapped in an ever-repeating cycle with increasingly twisted relationships, every choice leads to a completely different fate.",
+        pondthing_desc: "PondThing is a micro-horror narrative puzzle game. It follows Shen Qingheng, a narcissistic young man who is drawn into a sacrificial ritual. As his mind grows numb and begins to break down, he is ultimately saved by his family’s “love.”",
 
         screenshots: "Screenshots",
         screenshots_app: "App screenshots",
@@ -185,7 +185,7 @@ const I18N = {
 
         ourchat_desc: "OurChat — бесплатный симулятор общения с OC-питомцем на рабочем столе. Вы можете свободно импортировать образы питомцев, а текущая версия поддерживает подключение к API в формате OpenAI.",
         gympup_desc: "Романтическая сюжетная игра в стиле фурри, сочетающая визуальную новеллу с питомцем на рабочем столе. Общаясь с героями, вы увидите, как главный герой меняется и растёт — и физически, и внутренне.",
-        pondthing_desc: "Сюжетная головоломка с элементами хоррора. Во время ритуала, завершающегося смертью, главный герой получает способность возвращаться во времени. В бесконечном цикле повторяющихся событий и всё более искажающихся отношений каждый выбор ведёт к совершенно иной судьбе.",
+        pondthing_desc: "PondThing — это нарративная головоломка в жанре микро-хоррор. В центре истории — самовлюблённый юноша Шэнь Цинхэн, которого втягивают в жертвенный ритуал. Постепенно его чувства притупляются, а психика разрушается, но в конце концов его спасает «любовь» семьи.",
 
         screenshots: "Скриншоты",
         screenshots_app: "Скриншоты приложения",
@@ -254,7 +254,7 @@ const I18N = {
 
         ourchat_desc: "OurChat は無料の OC デスクトップペット・チャットシミュレーターです。デスクトップペットのキャラクターを自由にインポートでき、現在は OpenAI 形式の API 接続に対応しています。",
         gympup_desc: "獣人をテーマにした恋愛ナラティブゲーム。デスクトップペットとビジュアルノベルを組み合わせ、主人公との触れ合いを通じて、身体と心の両方が成長し変化していく姿を見届けることができます。",
-        pondthing_desc: "微ホラー系のナラティブパズルゲーム。死を終着点とする儀式の中で、主人公は時間を巻き戻す能力を手に入れる。繰り返される輪廻と徐々に歪んでいく人間関係の中、選択するたびにまったく異なる運命へと導かれていく。",
+        pondthing_desc: "『池の物体』は、箱庭謎解きとビジュアルノベルを融合させた軽めのホラーゲームです。自己愛の強い少年・沈青衡（しん・せいこう）が生贄の儀式に巻き込まれ、心が少しずつ麻痺して崩れていく中、最後には家族の「愛」によって救われる物語です。",
 
         screenshots: "スクリーンショット",
         screenshots_app: "アプリのスクリーンショット",
@@ -323,7 +323,7 @@ const I18N = {
 
         ourchat_desc: "OurChat 是一款免費的 OC 桌寵聊天模擬器，可以自由匯入桌寵形象，目前支援 OpenAI 格式的 API 接入。",
         gympup_desc: "一款獸人題材的戀愛敘事遊戲，融合桌面掛機與視覺小說玩法，您將在陪伴中見證主角從身體到內心的雙重成長與蛻變。",
-        pondthing_desc: "一款微恐敘事解謎遊戲。在一場以死亡為終點的儀式中，主角獲得了回溯時間的能力。面對不斷重複的輪迴與逐漸扭曲的人際關係，每一次選擇都將導向截然不同的命運。",
+        pondthing_desc: "《池中物》是一款微恐敘事解謎遊戲。主要講述自戀的少年沈青衡被捲入獻祭儀式後，心靈逐漸麻木、崩潰，最終被家人們以「愛」拯救的故事。",
 
         screenshots: "遊戲截圖",
         screenshots_app: "應用程式截圖",
